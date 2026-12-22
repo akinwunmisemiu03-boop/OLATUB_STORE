@@ -723,6 +723,11 @@ app.patch("/api/admin/orders/:id/status", requireAdmin, async (req, res) => {
 // 404
 // ======================================
 
+
+app.get("/", (req, res) => {
+    res.sendFile(path.join(PUBLIC_DIR, "index.html"));
+});
+
 app.use((req, res) => {
     res.status(404).json({
         message: "Route not found."
