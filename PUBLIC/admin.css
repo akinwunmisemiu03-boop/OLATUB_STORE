@@ -1,0 +1,431 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --dark: #171717;
+  --purple: #7046a5;
+  --light-purple: #f1eafa;
+  --background: #f6f6f8;
+  --white: #ffffff;
+  --text: #333333;
+  --muted: #777777;
+  --border: #e8e8ed;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* LOGIN */
+
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+}
+
+.login-card h1 {
+  font-size: 32px;
+  text-align: center;
+  color: var(--dark);
+}
+
+.login-card h1 span,
+.brand span {
+  color: var(--purple);
+}
+
+.login-card > p {
+  text-align: center;
+  color: var(--muted);
+  margin: 10px 0 30px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  outline: none;
+  background: white;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--purple);
+}
+
+.login-card input {
+  margin-bottom: 18px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font: inherit;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.login-card button {
+  width: 100%;
+  background: var(--purple);
+  color: white;
+  font-weight: bold;
+}
+
+/* DASHBOARD LAYOUT */
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: var(--dark);
+  color: white;
+  padding: 30px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  font-size: 27px;
+  font-weight: bold;
+  margin: 0 10px 45px;
+}
+
+.sidebar-label {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #999;
+  margin: 0 10px 15px;
+}
+
+.nav-button {
+  background: transparent;
+  color: #ccc;
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.nav-button:hover,
+.nav-button.active {
+  background: var(--purple);
+  color: white;
+}
+
+.logout-button {
+  margin-top: auto;
+  background: #343434;
+  color: white;
+}
+
+/* MAIN */
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.topbar h1 {
+  font-size: 27px;
+  color: var(--dark);
+  margin-bottom: 7px;
+}
+
+.topbar p,
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.admin-label {
+  background: var(--light-purple);
+  color: var(--purple);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.panel {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.stat-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  margin-top: 15px;
+  font-size: 28px;
+  color: var(--dark);
+}
+
+.panel h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* TABLES */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th,
+td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+th {
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.status-select {
+  min-width: 125px;
+  padding: 8px;
+}
+
+/* PRODUCT FORM */
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  margin-bottom: 7px;
+}
+
+.primary-button {
+  background: var(--purple);
+  color: white;
+  font-weight: bold;
+}
+
+.secondary-button {
+  background: #eeeeee;
+  color: #333;
+}
+
+.product-form {
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-grid input {
+  margin-top: 7px;
+}
+
+.product-form textarea {
+  margin-top: 7px;
+  margin-bottom: 15px;
+  resize: vertical;
+}
+
+.featured-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 20px;
+}
+
+.featured-label input {
+  width: auto;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.edit-button {
+  background: var(--light-purple);
+  color: var(--purple);
+  margin-right: 5px;
+}
+
+.delete-button {
+  background: #ffe9e9;
+  color: #b42318;
+}
+
+.message {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #b42318;
+}
+
+.page-message {
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar {
+    width: 200px;
+  }
+
+  .main-content {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 650px) {
+  .dashboard {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .brand {
+    margin: 0 0 15px;
+  }
+
+  .sidebar-label {
+    display: none;
+  }
+
+  .nav-button {
+    display: inline-block;
+    margin: 0 3px 8px 0;
+    padding: 10px;
+  }
+
+  .logout-button {
+    display: inline-block;
+    margin: 0 0 0 5px;
+    padding: 10px;
+  }
+
+  .main-content {
+    padding: 18px 12px;
+  }
+
+  .topbar h1 {
+    font-size: 21px;
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card h2 {
+    font-size: 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .panel {
+    padding: 15px;
+  }
+}

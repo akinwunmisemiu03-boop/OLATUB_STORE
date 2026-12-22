@@ -1,0 +1,272 @@
+[
+  {
+    "id": "rack-001",
+    "name": "Olatub Assorted Joggers Collection",
+    "category": "Streetwear",
+    "price": 17000,
+    "oldPrice": 20500,
+    "color": "Multi",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-01.avif",
+    "description": "Assorted collection of modern joggers for a premium streetwear look.",
+    "stock": 25,
+    "featured": false
+  },
+  {
+    "id": "grey-002",
+    "name": "Olatub Slate Grey Joggers",
+    "category": "Everyday",
+    "price": 17000,
+    "oldPrice": 20500,
+    "color": "Slate Grey",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-02.avif",
+    "description": "Modern slate grey joggers for a premium streetwear look.",
+    "stock": 14,
+    "featured": false
+  },
+  {
+    "id": "navy-003",
+    "name": "Olatub Navy Joggers",
+    "category": "Everyday",
+    "price": 17500,
+    "oldPrice": 21000,
+    "color": "Navy",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-03.avif",
+    "description": "Modern navy joggers for a premium streetwear look.",
+    "stock": 14,
+    "featured": true
+  },
+  {
+    "id": "beige-004",
+    "name": "Olatub Beige Joggers",
+    "category": "Streetwear",
+    "price": 16000,
+    "oldPrice": 19500,
+    "color": "Beige",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-04.avif",
+    "description": "Modern beige joggers for a premium streetwear look.",
+    "stock": 10,
+    "featured": false
+  },
+  {
+    "id": "grey-005",
+    "name": "Olatub Light Grey Joggers",
+    "category": "Streetwear",
+    "price": 16500,
+    "oldPrice": 20000,
+    "color": "Light Grey",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-05.avif",
+    "description": "Modern light grey joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": true
+  },
+  {
+    "id": "khaki-006",
+    "name": "Olatub Khaki Joggers",
+    "category": "Streetwear",
+    "price": 17000,
+    "oldPrice": 20500,
+    "color": "Khaki",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-06.avif",
+    "description": "Modern khaki joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": false
+  },
+  {
+    "id": "charcoal-007",
+    "name": "Olatub Charcoal Joggers",
+    "category": "Streetwear",
+    "price": 17500,
+    "oldPrice": 21000,
+    "color": "Charcoal",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-07.avif",
+    "description": "Modern charcoal joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": false
+  },
+  {
+    "id": "black-008",
+    "name": "Olatub Black Joggers",
+    "category": "Streetwear",
+    "price": 18000,
+    "oldPrice": 22000,
+    "color": "Black",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-08.avif",
+    "description": "Modern black joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": true
+  },
+  {
+    "id": "dark-grey-009",
+    "name": "Olatub Dark Grey Joggers",
+    "category": "Streetwear",
+    "price": 17500,
+    "oldPrice": 21000,
+    "color": "Dark Grey",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-09.avif",
+    "description": "Modern dark grey joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": false
+  },
+  {
+    "id": "slate-010",
+    "name": "Olatub Slate Joggers",
+    "category": "Streetwear",
+    "price": 17500,
+    "oldPrice": 21000,
+    "color": "Slate",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-10.avif",
+    "description": "Modern slate joggers for a premium streetwear look.",
+    "stock": 14,
+    "featured": false
+  },
+  {
+    "id": "cream-011",
+    "name": "Olatub Cream Joggers",
+    "category": "Sport",
+    "price": 16500,
+    "oldPrice": 20000,
+    "color": "Cream",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-11.avif",
+    "description": "Modern cream joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": true
+  },
+  {
+    "id": "grey-012",
+    "name": "Olatub Heather Grey Joggers",
+    "category": "Sport",
+    "price": 17000,
+    "oldPrice": 20500,
+    "color": "Heather Grey",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-12.jpg",
+    "description": "Modern heather grey joggers for a premium streetwear look.",
+    "stock": 14,
+    "featured": false
+  },
+  {
+    "id": "ash-grey-013",
+    "name": "Olatub Ash Grey Joggers",
+    "category": "Sport",
+    "price": 16500,
+    "oldPrice": 20000,
+    "color": "Ash Grey",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-13.jpg",
+    "description": "Modern ash grey joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": false
+  },
+  {
+    "id": "washed-black-014",
+    "name": "Olatub Washed Black Joggers",
+    "category": "Sport",
+    "price": 18000,
+    "oldPrice": 22000,
+    "color": "Washed Black",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-14.jpg",
+    "description": "Modern washed black joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": true
+  },
+  {
+    "id": "olive-015",
+    "name": "Olatub Olive Green Joggers",
+    "category": "Sport",
+    "price": 17500,
+    "oldPrice": 21000,
+    "color": "Olive Green",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "image": "/images/joggers-15.jpg",
+    "description": "Modern olive green joggers for a premium streetwear look.",
+    "stock": 15,
+    "featured": true
+  }
+]

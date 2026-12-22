@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olatub | Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <section class="login-screen" id="loginScreen">
+    <form class="login-card" id="loginForm">
+      <h1>OLATUB<span>.</span></h1>
+      <p>Store Administration</p>
+
+      <label for="adminPassword">Admin password</label>
+      <input
+        type="password"
+        id="adminPassword"
+        placeholder="Enter your admin password"
+        required
+      >
+
+      <button type="submit">Sign In</button>
+      <p class="message" id="loginMessage"></p>
+    </form>
+  </section>
+
+  <div class="dashboard hidden" id="dashboard">
+
+    <aside class="sidebar">
+      <div class="brand">OLATUB<span>.</span></div>
+      <p class="sidebar-label">STORE MANAGEMENT</p>
+
+      <button class="nav-button active" data-section="overview">Overview</button>
+      <button class="nav-button" data-section="products">Products</button>
+      <button class="nav-button" data-section="orders">Orders</button>
+
+      <button class="logout-button" id="logoutButton">Log Out</button>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">Dashboard Overview</h1>
+          <p>Manage your Olatub online store.</p>
+        </div>
+        <span class="admin-label">ADMIN</span>
+      </header>
+
+      <section class="content-section" id="overviewSection">
+        <div class="stats-grid">
+          <article class="stat-card">
+            <p>Total Products</p>
+            <h2 id="totalProducts">0</h2>
+          </article>
+
+          <article class="stat-card">
+            <p>Total Orders</p>
+            <h2 id="totalOrders">0</h2>
+          </article>
+
+          <article class="stat-card">
+            <p>Pending Orders</p>
+            <h2 id="pendingOrders">0</h2>
+          </article>
+
+          <article class="stat-card">
+            <p>Total Sales</p>
+            <h2 id="totalSales">₦0</h2>
+          </article>
+        </div>
+
+        <div class="panel">
+          <h2>Recent Orders</h2>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="recentOrders"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section hidden" id="productsSection">
+        <div class="section-heading">
+          <div>
+            <h2>Products</h2>
+            <p>Add, edit and manage your joggers.</p>
+          </div>
+          <button class="primary-button" id="showProductForm">+ Add Product</button>
+        </div>
+
+        <form class="panel product-form hidden" id="productForm">
+          <h2 id="formTitle">Add New Product</h2>
+          <input type="hidden" id="productId">
+
+          <div class="form-grid">
+            <div>
+              <label for="productName">Product name</label>
+              <input id="productName" required>
+            </div>
+
+            <div>
+              <label for="productCategory">Category</label>
+              <input id="productCategory" required>
+            </div>
+
+            <div>
+              <label for="productPrice">Price (₦)</label>
+              <input id="productPrice" type="number" min="0" required>
+            </div>
+
+            <div>
+              <label for="productOldPrice">Old price (₦)</label>
+              <input id="productOldPrice" type="number" min="0">
+            </div>
+
+            <div>
+              <label for="productColor">Colour</label>
+              <input id="productColor" required>
+            </div>
+
+            <div>
+              <label for="productSizes">Sizes</label>
+              <input id="productSizes" placeholder="S, M, L, XL" required>
+            </div>
+
+            <div>
+              <label for="productImage">Image path</label>
+              <input id="productImage" placeholder="/Images/joggers-01.avif" required>
+            </div>
+
+            <div>
+              <label for="productStock">Stock quantity</label>
+              <input id="productStock" type="number" min="0" required>
+            </div>
+          </div>
+
+          <div>
+            <label for="productDescription">Description</label>
+            <textarea id="productDescription" rows="3"></textarea>
+          </div>
+
+          <label class="featured-label">
+            <input type="checkbox" id="productFeatured">
+            Featured product
+          </label>
+
+          <div class="form-actions">
+            <button class="primary-button" type="submit" id="saveProductButton">Save Product</button>
+            <button class="secondary-button" type="button" id="cancelProductForm">Cancel</button>
+          </div>
+
+          <p class="message" id="productMessage"></p>
+        </form>
+
+        <div class="panel">
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Image</th>
+                  <th>Product</th>
+                  <th>Category</th>
+                  <th>Price</th>
+                  <th>Stock</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="productsTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section hidden" id="ordersSection">
+        <div class="section-heading">
+          <div>
+            <h2>Customer Orders</h2>
+            <p>View orders and update their status.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Phone</th>
+                  <th>Items</th>
+                  <th>Total</th>
+                  <th>Payment</th>
+                  <th>Status</th>
+                  <th>Update</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <p class="message page-message" id="pageMessage"></p>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
